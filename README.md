@@ -14,7 +14,7 @@ This repository delivers an end-to-end product analytics audit evaluating experi
 | **2** | **Funnel & Friction Analysis** | [`notebook/02_funnel_analysis.ipynb`](notebook/02_funnel_analysis.ipynb)<br>[`findings/02_funnel_friction.md`](findings/02_funnel_friction.md) | ✅ Done |
 | **3** | **Cohort Retention Dynamics** | [`notebook/03_cohort_retention.ipynb`](notebook/03_cohort_retention.ipynb)<br>[`findings/03_retention_dynamics.md`](findings/03_retention_dynamics.md) | ✅ Done |
 | **4** | **A/B Test Statistical Diagnostics** | [`notebook/04_ab_test_evaluation.ipynb`](notebook/04_ab_test_evaluation.ipynb)<br>[`findings/04_experiment_diagnostics.md`](findings/04_experiment_diagnostics.md) | ✅ Done |
-| **5** | **Executive Decision Memorandum** | [`findings/05_executive_memo.md`](memo/executive_memo.md) | ✅ Done |
+| **5** | **Executive Decision Memorandum** | [`findings/05_executive_memo.md`](findings/executive_decision_memo.md) | ✅ Done |
 
 ---
 
@@ -48,20 +48,20 @@ ab-testing-product-analytics/
 └── README.md
 
 ```
-## Key Findings (Milestones 2–4 Audit)
+## Key Findings 
 
-### 1. Funnel Friction & Mobile Regressions (Milestone 2)
+### 1. Funnel Friction & Mobile Regressions 
 * **Overall Conversion:** Platform baseline conversion from Homepage Landing to Signup Completion is **$13.01\%$** ($1,301$ completions across $10,000$ unique visitors: 5,004 Desktop, 4,996 Mobile).
 * **Mobile Checkout Collapse:** The primary friction point is **Step 3 $\rightarrow$ Step 4 (Add to Cart to Checkout Start)**. Mobile step completion drops to **$30.14\%$** ($69.86\%$ drop-off) versus **$61.14\%$ on Desktop**—a staggering **$31.00\text{pp}$ deficit** on mobile.
 * **Cumulative Platform Disparity:** End-to-end cumulative conversion exhibits a **$2.9\times$ disparity**: Desktop converts at **$19.26\%$** ($964$ users) versus only **$6.75\%$** ($337$ users) on Mobile ($+12.51\text{pp}$ gap).
 * **Root Cause:** Mobile viewports force critical payment information and primary CTAs below the fold, driving premature cart abandonment.
 
-### 2. Longitudinal Cohort Retention Dynamics (Milestone 3)
+### 2. Longitudinal Cohort Retention Dynamics
 * **Product-Market Fit Baseline:** Tracking 1,200 users across 6 cohorts (Jan–Jun 2024) reveals an **Asymptotic Flattening Retention Curve** stabilizing at **$26.37\%–31.84\%$** from Month 4 onwards.
 * **Bucket Leak Audit:** The bucket is **not** leaking faster. Month 1 retention across newer cohorts (Apr: $51.2\%$, May: $49.2\%$, Jun: $52.0\%$) matches or exceeds older cohorts (Jan: $47.9\%$, Feb: $46.4\%$).
 * **Leverage Point:** Over **$68.6\%$** of all cumulative churn occurs in Month 1 (~$50.4\%$ initial drop-off), demonstrating that onboarding and Day 1–14 activation are the primary growth levers.
 
-### 3. A/B Test Statistical Audit (Milestone 4)
+### 3. A/B Test Statistical Audit 
 Auditing the Growth Team's claim (*"Conversion lifted from 2.8% to 3.2%, p=0.015, ship immediately!"*) revealed that the global winner is an illusion driven by three critical failure modes:
 
 | Diagnostic Gate | Control ($N=25,053$) | Variant ($N=24,947$) | Delta / Lift | Test Statistic & $p$-Value | Status / Verdict |
@@ -73,6 +73,10 @@ Auditing the Growth Team's claim (*"Conversion lifted from 2.8% to 3.2%, p=0.015
 | **Guardrail Metric: 30-Day ARPU** | **\$3.31** | **\$2.92** | **-\$0.39** ($-11.9\%$) | Welch's $t = -2.14$, $p = 0.0323$ | 🔴 Statistically Significant Drop |
 | **Sample Ratio Mismatch (SRM)** | $25,053$ ($50.1\%$) | $24,947$ ($49.9\%$) | Expected 50/50 | $\chi^2 = 0.2247$, $p = 0.6355$ | 🟢 Gate Passed (No SRM) |
 | **Temporal Stability (Novelty)** | W1: $+0.47\text{pp}$ | W2: $+0.27\text{pp}$ | $-0.20\text{pp}$ Fade | $-42.6\%$ decay rate | ⚠️ Novelty Wear-Off |
+
+## Cohort Retention Heatmap
+(figures/cohort_retention_heatmap.png)
+
 
 #### The Three Fatal Failure Modes:
 1. **MDE Underperformance & Novelty Fade:** The $+0.37\text{pp}$ lift failed to clear the business case $+0.50\text{pp}$ MDE. Lift decayed by **$42.6\%$** in Week 2, signaling visual novelty wear-off.
@@ -92,6 +96,6 @@ Deploying Homepage V2 platform-wide would decrease net platform revenue and harm
 2. **Mobile Rollback & Viewport Remediation:** Revert mobile traffic to Control immediately. Redesign the mobile hero container to pin the primary signup CTA above the fold, remediating the friction discovered in Milestone 2.
 3. **Monetization Safeguards:** Re-engineer the onboarding experience for variant signups to introduce premium tier discovery hooks before considering any future global deployment.
 
-*(Read the complete CPO Executive Decision Memorandum in [`memo/executive_memo.md`](memo/executive_memo.md).)*
+
 
 ---
