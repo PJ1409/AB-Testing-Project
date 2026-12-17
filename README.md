@@ -47,8 +47,7 @@ ab-testing-product-analytics/
 ├── .gitignore
 └── README.md
 
----
-
+```
 ## Key Findings (Milestones 2–4 Audit)
 
 ### 1. Funnel Friction & Mobile Regressions (Milestone 2)
@@ -96,21 +95,3 @@ Deploying Homepage V2 platform-wide would decrease net platform revenue and harm
 *(Read the complete CPO Executive Decision Memorandum in [`memo/executive_memo.md`](memo/executive_memo.md).)*
 
 ---
-
-## Setup & Reproduction
-
-```bash
-# 1. Clone repository
-git clone 
-cd ab-testing-product-analytics
-
-# 2. Initialize virtual environment
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Launch Jupyter Lab
-jupyter lab
-```
