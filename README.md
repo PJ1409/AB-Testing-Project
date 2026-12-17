@@ -74,14 +74,17 @@ Auditing the Growth Team's claim (*"Conversion lifted from 2.8% to 3.2%, p=0.015
 | **Sample Ratio Mismatch (SRM)** | $25,053$ ($50.1\%$) | $24,947$ ($49.9\%$) | Expected 50/50 | $\chi^2 = 0.2247$, $p = 0.6355$ | 🟢 Gate Passed (No SRM) |
 | **Temporal Stability (Novelty)** | W1: $+0.47\text{pp}$ | W2: $+0.27\text{pp}$ | $-0.20\text{pp}$ Fade | $-42.6\%$ decay rate | ⚠️ Novelty Wear-Off |
 
-## Cohort Retention Heatmap
-(figures/cohort_retention_heatmap.png)
-
-
 #### The Three Fatal Failure Modes:
 1. **MDE Underperformance & Novelty Fade:** The $+0.37\text{pp}$ lift failed to clear the business case $+0.50\text{pp}$ MDE. Lift decayed by **$42.6\%$** in Week 2, signaling visual novelty wear-off.
 2. **Monetization Guardrail Breach:** 30-day ARPU declined by **$11.9\%$** (\$3.31 $\rightarrow$ \$2.92, $p = 0.0323$), driven by a **$22.2\%$ drop in spend per converted user** (\$116.59 $\rightarrow$ \$90.71).
 3. **Simpson's Paradox / Mobile Failure:** Desktop was a verified winner ($+0.91\text{pp}$, $+26.9\%$, $p < 0.001$), while Mobile regressed ($-0.16\text{pp}$, $-6.9\%$, $p = 0.421$) and mobile ARPU cratered by $-28.1\%$.
+
+---
+## Visualizations
+
+### Cohort Retention Analysis
+
+![Cohort Retention Heatmap](findings/03_cohort_retention_heatmap.png)
 
 ---
 
