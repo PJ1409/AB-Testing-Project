@@ -84,7 +84,7 @@ Auditing the Growth Team's claim (*"Conversion lifted from 2.8% to 3.2%, p=0.015
 
 ### Cohort Retention Analysis
 
-![Cohort Retention Heatmap](figures/03_cohort_retention_heatmap.png)
+![Cohort Retention Heatmap](figures/cohort_retention_heatmap.png)
 
 ---
 
