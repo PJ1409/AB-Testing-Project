@@ -47,6 +47,7 @@ The trajectory is classified as a **Flattening (Asymptotic) Retention Curve**:
 
 ### 5. Strategic Recommendations
 
-1. **Optimize Days 1–14 Onboarding**: Focus retention initiatives on first-week activation checklists to lift $M_1$ retention from $49.6\%$ toward $60\%$.
-2. **Confident LTV Scaling**: Because retention reliably flattens at $\sim 26.5\%$, marketing can safely scale paid acquisition against dependable lifetime value floors.
-3. **Resurrection Loops**: Deploy automated re-engagement triggers at Day 45 to test converting the flat tail into a smiling curve.
+Improve onboarding: Simplify registration and first-use experiences, provide guided product tours, and help users reach their first meaningful outcome quickly.
+Strengthen early engagement: Introduce contextual reminders, personalized onboarding messages, and follow-up communication during the first 30 days.
+Target mid-lifecycle users: Use behavioral triggers to identify users whose activity is declining and deliver relevant feature education, reminders, or re-engagement campaigns around M2–M3.
+Monitor cohort performance: Track M1, M3, and M6 retention for future cohorts to evaluate whether interventions improve long-term engagement.

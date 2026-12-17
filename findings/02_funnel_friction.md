@@ -53,7 +53,7 @@ Tracking distinct users across the 5 sequential stages reveals a company-wide ba
 
 #### Device Analysis Insights:
 1. **Symmetric Top-of-Funnel Browsing**: Desktop and mobile display comparable discovery intent ($69.68\%$ vs. $64.93\%$ product view rates).
-2. **The Checkout Initiation Collapse**: At **Add to Cart $\rightarrow$ Checkout Start**, mobile conversion plummets to **30.14%**, compared to **61.14% on Desktop**—a massive **31.00pp deficit** and a **69.86% mobile drop-off rate**.
+2. **The Checkout Initiation Collapse**: At **Add to Cart $\rightarrow$ Checkout Start**, mobile conversion falls to **30.14%**, compared to **61.14% on Desktop**—a massive **31.00pp deficit** and a **69.86% mobile drop-off rate**.
 3. **Terminal Parity**: Once checkout is initiated, mobile users convert at **78.19%**, nearly matching desktop (**80.20%**). The friction is strictly localized to the transition from the cart into the checkout screen.
 
 ## 4. Business Implications and Recommendations
